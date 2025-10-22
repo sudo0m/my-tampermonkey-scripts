@@ -13,10 +13,10 @@
 
     // --- 你的选择器 ---
 	// 成交额
-	const limitTotal2 = 80
+	const limitTotal2 = 128
 
     // 1. 数据源
-    const DATA_SELECTOR = "#__APP > div > div.bg-TradeBg.md\\:pt-\\[4px\\].h-\\[1097px\\].relative.flex-layout-container > div > div:nth-child(6) > div > div > div > div.mt-\\[8px\\].h-\\[calc\\(100\\%-42px\\)\\].text-\\[12px\\].font-\\[400\\].pl-\\[16px\\] > div > div:nth-child(2) > div > div > div:nth-child(1) > div.flex-1.cursor-pointer";
+    const DATA_SELECTOR = "#__APP > div > div.bg-TradeBg.md\\:pt-\\[4px\\].h-\\[1097px\\].relative.flex-layout-container > div > div:nth-child(7) > div > div > div > div.mt-\\[8px\\].h-\\[calc\\(100\\%-42px\\)\\].text-\\[12px\\].font-\\[400\\].pl-\\[16px\\] > div > div:nth-child(2) > div > div > div:nth-child(1) > div.flex-1.cursor-pointer.min-w-\\[72px\\]";
 
     // 2. 价格输入框
     const PRICE_INPUT_SELECTOR = "#limitPrice";
@@ -25,7 +25,7 @@
     const TOTAL_INPUT_SELECTOR = "#limitTotal";
 
     // 4. 按钮的“参考位置” (你提供的选择器)
-    const REFERENCE_BUTTON_SELECTOR = "#__APP > div > div.bg-TradeBg.md\\:pt-\\[4px\\].h-\\[1097px\\].relative.flex-layout-container > div > div:nth-child(8) > div > div > div > div > div.bn-flex.h-auto.md\\:h-\\[310px\\].flex-col.justify-start.gap-y-\\[12px\\].mt-\\[8px\\] > button:nth-child(7)";
+    const REFERENCE_BUTTON_SELECTOR = "#__APP > div > div.bg-TradeBg.md\\:pt-\\[4px\\].h-\\[1097px\\].relative.flex-layout-container > div > div:nth-child(9) > div > div > div > div > div.bn-flex.h-auto.md\\:h-\\[310px\\].flex-col.justify-start.gap-y-\\[12px\\].mt-\\[8px\\] > button";
 
     // --- 核心功能 ---
 
