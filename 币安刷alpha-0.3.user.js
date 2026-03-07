@@ -15,8 +15,8 @@
 	// 成交额
 	const limitTotal2 = 128
 
-    // 1. 数据源
-    const DATA_SELECTOR = "#__APP > div > div.bg-TradeBg.md\\:pt-\\[4px\\].h-\\[1097px\\].relative.flex-layout-container > div > div:nth-child(7) > div > div > div > div.mt-\\[8px\\].h-\\[calc\\(100\\%-42px\\)\\].text-\\[12px\\].font-\\[400\\].pl-\\[16px\\] > div > div:nth-child(2) > div > div > div:nth-child(1) > div.flex-1.cursor-pointer.min-w-\\[72px\\]";
+    // 1. 数据源 获取的最新数据 ，这里选择成交记录 价格usdt的dom元素 获取要使用 获取js路径
+    const DATA_SELECTOR = "#__APP > div.bg-TradeBg.flex.flex-col > div.bg-TradeBg.md\\:pt-\\[4px\\].h-\\[1097px\\].relative.flex-layout-container > div > div:nth-child(6) > div > div > div > div.text-PrimaryText.w-full.h-full > div > div > div:nth-child(2) > div > div > div:nth-child(1) > div.flex-1.cursor-pointer.min-w-\\[72px\\]";
 
     // 2. 价格输入框
     const PRICE_INPUT_SELECTOR = "#limitPrice";
@@ -24,8 +24,8 @@
     // 3. 总额输入框
     const TOTAL_INPUT_SELECTOR = "#limitTotal";
 
-    // 4. 按钮的“参考位置” (你提供的选择器)
-    const REFERENCE_BUTTON_SELECTOR = "#__APP > div > div.bg-TradeBg.md\\:pt-\\[4px\\].h-\\[1097px\\].relative.flex-layout-container > div > div:nth-child(9) > div > div > div > div > div.bn-flex.h-auto.md\\:h-\\[310px\\].flex-col.justify-start.gap-y-\\[12px\\].mt-\\[8px\\] > button";
+    // 4. 在买入的按钮元素，会在这个元素之前添加一个自己设置的dom 获取要使用 获取js路径
+    const REFERENCE_BUTTON_SELECTOR = "#__APP > div.bg-TradeBg.flex.flex-col > div.bg-TradeBg.md\\:pt-\\[4px\\].h-\\[1097px\\].relative.flex-layout-container > div > div:nth-child(8) > div > div > div > div > div.bn-flex.h-auto.md\\:h-\\[310px\\].flex-col.justify-start.gap-y-\\[8px\\].mt-\\[8px\\] > div.flex.flex-col.gap-\\[10px\\] > button.bn-button.bn-button__buy.data-size-middle.w-full";
 
     // --- 核心功能 ---
 
